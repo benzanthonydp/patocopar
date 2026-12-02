@@ -1,4 +1,8 @@
 {
-  "version": "5.9",
-  "apk": "https://benzanthonydp.github.io/patocopar/patocopar.apk"
+  "version": "6.0",
+  "apk": "https://benzanthonydp.github.io/patocopar/patocopar.apk",
+  "shellMin": 52,
+  "apkSha": "c7dea9402cf77aeee5c866023c6b90575bc411046574ad67851e3a37fe507875",
+  "ota": "https://benzanthonydp.github.io/patocopar/pato.bin",
+  "otaSha": "e9c3104c8471bff99b831f9a64add39816fa53d163676495d13f7045e5b2dffc"
 }
