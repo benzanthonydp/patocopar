@@ -1,7 +1,7 @@
-/* PatoCOPAR offline copy. build.py --web fills in patocopar-5.8-7acc1c4af1 (the version plus a short fingerprint of the app), so a new app file means a new cache.
+/* PatoCOPAR offline copy. build.py --web fills in patocopar-5.9-cecc9db494 (the version plus a short fingerprint of the app), so a new app file means a new cache.
    This file only touches Cache Storage. It never reads or changes localStorage or IndexedDB, so saved answers are never affected. */
 const PREFIX = "patocopar-";
-const CACHE = "patocopar-5.8-7acc1c4af1";
+const CACHE = "patocopar-5.9-cecc9db494";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./apple-touch-icon.png", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", e => {
@@ -19,6 +19,16 @@ self.addEventListener("activate", e => {
 
 self.addEventListener("message", e => {
   if (e.data && e.data.type === "SKIP_WAITING") self.skipWaiting();
+});
+
+self.addEventListener("notificationclick", e => {
+  e.notification.close();
+  e.waitUntil(
+    self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(list => {
+      for (const c of list) { if ("focus" in c) return c.focus(); }
+      if (self.clients.openWindow) return self.clients.openWindow("./");
+    })
+  );
 });
 
 self.addEventListener("fetch", e => {
