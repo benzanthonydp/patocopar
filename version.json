@@ -1,8 +1,8 @@
 {
-  "version": "8.7.9",
+  "version": "8.8.0",
   "apk": "https://benzanthonydp.github.io/patocopar/patocopar.apk",
   "shellMin": 85,
-  "apkSha": "8edb1595ab14cafa2d5faffb04a6c9e5d75ff6949d6c827fdd10e0003f4b5c3c",
+  "apkSha": "9101eebdfb7ae121f9925d578e4c6e6600182b8fc687501dc4f9cb5b3fc805ca",
   "ota": "https://benzanthonydp.github.io/patocopar/pato.bin",
-  "otaSha": "15f89ba83e913803e3d032398d156711f68ec8921d0aa8f6c34c5fcfb16e5847"
+  "otaSha": "9d036a768389d408f575cbdee6d235c0a99c0aa13d41793d1d2fae9ed8b94089"
 }
